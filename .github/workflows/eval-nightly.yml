@@ -1,0 +1,23 @@
+name: Nightly evals
+
+# Runs the full benchmark (evals/) nightly and posts scores to evals/scores/.
+# Fails on regression beyond tolerance — the guard against silent quality decay.
+# TODO(M5): implement `pnpm eval` and score comparison, then enable the schedule.
+
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "0 3 * * *"
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - run: pnpm install
+      - run: echo "TODO(M5) — pnpm eval, compare against evals/scores/latest.json, fail on regression"

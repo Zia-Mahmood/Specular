@@ -1,0 +1,47 @@
+name: Bug report
+description: Something broke — scan, generation, loop, or UI
+labels: ["bug", "triage"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - scanner (specular scan / component map)
+        - pipeline (generation / providers / import validation)
+        - harness (rendering / screenshots)
+        - diff (similarity / feedback)
+        - cli
+        - web UI
+        - docs
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: Commands run + a minimal repo or fixture if possible. For scanner bugs, the offending component source is gold. For loop bugs, attach the run's artifact trail (`.specular/runs/<id>/`) — scrub anything proprietary first.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Specular version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "Node 20.11 / pnpm 9 / Windows 11 / provider: anthropic"
+    validations:
+      required: true

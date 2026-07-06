@@ -1,0 +1,21 @@
+# deps & builds
+node_modules/
+dist/
+*.tsbuildinfo
+
+# specular run artifacts (may contain screenshots of proprietary UI)
+.specular/
+
+# env & keys — never commit
+.env
+.env.*
+
+# tooling
+coverage/
+playwright-report/
+test-results/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.claude/settings.local.json

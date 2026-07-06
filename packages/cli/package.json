@@ -1,0 +1,11 @@
+{
+  "name": "specular",
+  "version": "0.0.0",
+  "description": "Design-to-code that writes code the way your codebase does — CLI: scan / generate / serve",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "specular": "./dist/main.js"
+  },
+  "files": ["dist"]
+}

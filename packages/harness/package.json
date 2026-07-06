@@ -1,0 +1,11 @@
+{
+  "name": "@specular/harness",
+  "version": "0.0.0",
+  "description": "Isolated Vite render harness + Playwright screenshotting at breakpoints",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": ["dist"]
+}
